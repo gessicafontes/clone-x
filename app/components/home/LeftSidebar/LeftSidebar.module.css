@@ -1,0 +1,138 @@
+.container {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 50px;
+    padding: 4px;
+    height: 100vh;
+}
+
+.twitterIcon {
+    margin-bottom: 24px;
+    color: #FFF;
+}
+
+.twitterIcon svg {
+    width: 30px;
+    height: 30px;
+}
+
+.links > * + * {
+    margin-top: 8px;
+}
+
+.link {
+    color: #FFF;
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    border-radius: calc(infinity * 1px);
+    text-decoration: none;
+}
+
+.link:hover {
+    background-color: var(--color-hover);
+}
+
+.link svg {
+    width: 30px;
+    height: 30px;
+}
+
+.link span {
+    display: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.post {
+    display: none;
+    background-color: #FFF;
+    color: #000;
+    padding: 12px;
+    width: 100%;
+    margin-top: 12px;
+    font-weight: bold;
+    border-radius: calc(infinity * 1px);
+    cursor: pointer;
+    border: none;
+}
+
+.postMobile {
+    background-color: var(--color-primary);
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: calc(infinity * 1px);
+    cursor: pointer;
+    color: #FFF;
+    border: none;
+}
+
+.postMobile svg {
+    height: 30px;
+    width: 30px;
+}
+
+.profile {
+    margin-top: 40px;
+    color: #FFF;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.profile div:first-child {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.profile img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: calc(infinity * 1px);
+    margin-right: 12px;
+}
+
+.informationProfile {
+    display: none;
+}
+
+.name {
+    font-weight: 600;
+}
+
+.hashtag {
+    color: var(--color-secondary-text);
+}
+
+@media (min-width: 1024px) {
+    .container {
+        width: 400px;
+        padding: 16px;
+        padding-left: 120px;
+    }
+
+    .link {
+        gap: 12px;
+    }
+
+    .link span {
+        display: inline;
+    }
+
+    .post {
+        display: block;
+    }
+
+    .postMobile {
+        display: none;
+    }
+
+    .informationProfile {
+        display: block;
+    }
+
+}

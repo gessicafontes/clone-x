@@ -1,0 +1,25 @@
+.container {
+    margin-right: 8px;
+    border: 1px solid var(--color-border);
+    margin-left: 12px;
+    min-height: 100vh;
+    margin-bottom: 20rem;
+}
+
+@media (width >= 768px) {
+    .container {
+        margin-right: calc(var(--spacing) * 10);
+    }
+}
+
+@media (min-width: 1024px) {
+    .container {
+        margin-left: 25rem;
+    }
+}
+
+@media (min-width: 1280px) {
+    .container {
+        margin-right: 27.5rem;
+    }
+}
